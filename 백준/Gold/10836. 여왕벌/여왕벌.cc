@@ -48,7 +48,7 @@ int main() {
 
     for (int i = 1; i < m; i++) {
         for (int j = 1; j < m; j++) {
-            a[i][j] += max(a[i][j - 1], max(a[i - 1][j - 1], a[i - 1][j]));
+            a[i][j] += a[0][j];
         }
     }
 
